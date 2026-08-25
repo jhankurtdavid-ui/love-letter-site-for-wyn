@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Something For You 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky"></div>
+  <div id="hearts"></div>
+
+  <main class="app">
+    <!-- PAGE 1 -->
+    <section class="page active" id="page1">
+      <div class="sticker">♡</div>
+      <div class="cat">૮ ˶ᵔ ᵕ ᵔ˶ ა</div>
+      <p class="eyebrow">A tiny website made with love</p>
+      <h1>Hey, my wyina.</h1>
+      <p class="subtitle">I made something small for you...<br>but it carries a very big feeling.</p>
+      <button class="primary" onclick="goTo(2)">Open my little surprise <span>♡</span></button>
+      <p class="hint">tap the button, pretty please</p>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page2">
+      <div class="top-icon">💌</div>
+      <p class="eyebrow">Be honest...</p>
+      <h2>How much do you think<br>you mean to me?</h2>
+      <div class="choice-grid">
+        <button onclick="answer(30)">30%<small>maybe?</small></button>
+        <button onclick="answer(60)">60%<small>getting warmer</small></button>
+        <button onclick="answer(80)">80%<small>pretty close</small></button>
+        <button onclick="answer(100)">100%<small>that's the one ♡</small></button>
+      </div>
+      <p id="answerText" class="answer-text"></p>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page" id="page3">
+      <div class="meter-card">
+        <div class="cat">૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</div>
+        <h2 id="meterTitle">Awww, that's more like it!</h2>
+        <div class="percent" id="percent">100%</div>
+        <div class="gauge">
+          <div class="gauge-fill" id="gaugeFill"></div>
+          <div class="needle" id="needle"></div>
+          <div class="gauge-center">love</div>
+        </div>
+        <p id="meterMessage">And honestly, even 100% isn't enough to explain it.</p>
+      </div>
+      <button class="primary" onclick="goTo(4)">Okay... there's more ♡</button>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page" id="page4">
+      <p class="eyebrow">A few reasons</p>
+      <h2>Why I choose you</h2>
+      <div class="reasons">
+        <article><span>01</span><h3>Your smile</h3><p>It has a way of making ordinary moments feel special.</p></article>
+        <article><span>02</span><h3>Your heart</h3><p>I love the kindness, effort, and love you give even when things are hard.</p></article>
+        <article><span>03</span><h3>You being you</h3><p>I don't need perfection. I just want the real you beside me.</p></article>
+      </div>
+      <button class="primary" onclick="goTo(5)">Read the letter 💗</button>
+    </section>
+
+    <!-- PAGE 5 -->
+    <section class="page letter-page" id="page5">
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter-paper">
+          <div class="letter-content">
+            <p class="date">For my favorite person ♡</p>
+            <h2>My love,</h2>
+            <p>
+              I made this little corner of the internet because sometimes
+              ordinary words don't feel like enough.
+            </p>
+            <p>
+              Wyina, you’re my everything. The moment my soul found you,
+‎             it whispered—“Oh, there you are. I’ve been searching for you
+‎             my whole life.” I’ll kiss every one of your flaws until you truly
+‎             understand how deeply, completely loved you are. I choose you.
+‎             And I’ll keep choosing you—over and over, without pause, without 
+‎             a single doubt, in every heartbeat, now and always.
+              I want you to know that I appreciate every little thing you do.
+              Your presence, your smile, your patience, and even the little
+              moments we sometimes overlook mean so much to me.
+            </p>
+            <p>
+              Bae, it’s been 5 months since I met you back in 2024. I never thought I’d love someone this deeply, not like this—never saw myself loving anyone else. I truly believe it’s destiny. I think God guided our paths twice just so I could find my way to you. Please don’t let this fire burn out. Let me burn for you; let this love be a flame that warms you, that stays yours forever. Don’t give up on us—ever.
+              I don't promise that every day will be perfect. But I promise
+              that when things get difficult, I will keep choosing us,
+              listening to you, and doing my best to love you properly.
+            </p>
+            <p>
+              My love, above everything else—I just want you to be happy. I want our love to be your safe place, your comfort, and your joy. Let this love be the fire that warms you, not the one that weighs you down. Let me be the one who lifts you up, who makes you feel safe, and who reminds you every day: you are enough, you are cherished, and your happiness matters most to me. Whatever it takes, I’ll stay. I’ll choose you, I’ll love you, and I’ll always, always try to make you happy. Don’t ever forget that.
+‎              Wherever life takes us, I hope you always remember this:
+‎              you are loved, you are enough, and you will always have a
+‎              special place in my heart.
+              Wherever life takes us, I hope you always remember this:
+              you are loved, you are enough, and you will always have a
+              special place in my heart.
+            </p>
+            <p class="signature">Always yours,<br><span>your chikolet munchkin ♡</span></p>
+          </div>
+        </div>
+      </div>
+      <button class="primary" onclick="goTo(6)">One last thing...</button>
+    </section>
+
+    <!-- PAGE 6 -->
+    <section class="page final-page" id="page6">
+      <div class="big-heart">♥</div>
+      <p class="eyebrow">No more buttons after this.</p>
+      <h1>I love you.</h1>
+      <p class="subtitle">
+        Thank you for being part of my life.<br>
+        This little website is just a tiny piece of how much you mean to me.
+      </p>
+      <div class="photo-placeholder">
+        <img src="images/your-photo.jpg" alt="Our favorite photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span>Put your favorite photo here 📸</span>
+      </div>
+      <p class="forever">♡ yours, always ♡</p>
+      <button class="ghost" onclick="restart()">Replay from the beginning</button>
+    </section>
+  </main>
+
+  <div class="progress">
+    <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
